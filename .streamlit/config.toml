@@ -1,0 +1,13 @@
+[global]
+developmentMode = false
+
+[theme]
+base = "dark"
+primaryColor = "#65EAC0"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#152235"
+textColor = "#ECF4FF"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false

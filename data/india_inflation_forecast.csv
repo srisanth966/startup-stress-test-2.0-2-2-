@@ -1,0 +1,4 @@
+months_ahead,release_month,forecast_yoy_pct,method,historical_mean_error_pp
+3,2027-02,6.09,Last value,1.29
+6,2027-05,6.09,Last value,1.93
+12,2027-11,5.483333333333333,Three-month average,2.23

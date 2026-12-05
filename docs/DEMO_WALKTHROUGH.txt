@@ -1,0 +1,85 @@
+StartupStressTest | THE BOYS | PS-FIN-02
+See the top-level README for launch instructions.
+
+TWO-MINUTE JUDGE DEMO
+1. On Home, click Open simulator. Keep the Demo workspace and Cloud kitchen
+   preset at their defaults. Click Run 1,000 simulations.
+2. Under Simulation results, compare Worst case, Realistic, and Best case.
+   In month 1, the realistic case averages 471.4 sales and needs 539 orders
+   to break even. Open Monthly sales, break-even, revenue, and cash burn
+   for the month-by-month figures.
+3. Under Cash stress test, check the base result of 35.0% simulated survival
+   and the London Strategic Edge inflation scenario at 21.8%. The baseline
+   needs INR 72,840 in additional cash to reach 90% simulated survival.
+   Survival means avoiding a cash shortfall over all 12 months.
+4. In Ask the advisor, choose Built-in and ask "How many orders do I need to
+   break even?" or "How much extra cash do I need for 90% survival?"
+
+INDIA-WIDE STARTUP COMPETITOR DEMO
+1. In Simulator, describe the idea as AI inventory software for small retailers.
+   Choose Custom startup under Business preset.
+2. Open Customer and competitor evidence. Set Competitor market to India-wide
+   and enter Independent retailers as the target customers for competitor search.
+3. Use the web search buttons, or Find startup competitors with Gemini if
+   the Gemini key and a search-enabled API plan are configured.
+4. Confirm one or more publicly listed prices from the source pages. Add those
+   offers to the price table with India as the locality and a matching unit,
+   such as monthly subscription. Apply the sourced median as the selling price
+   and rerun the simulation to see the impact.
+
+OFFLINE REVIEW WALKTHROUGH
+1. Enter AI inventory software for independent retailers as the startup idea
+   and choose Custom startup.
+2. Under Customer and competitor evidence, choose Ready-to-run inventory demo.
+   Click Find competitors and draft a stress test to see the curated sources.
+3. Open Simulate a competitor move and click Load the demo scenario.
+4. Enable Estimate costs from a budget to itemize costs. Optionally use
+   Estimate demand from customer reach to set the quiet, typical and busy range.
+5. Click Run 1,000 simulations. Show the worst, realistic and best outcomes.
+   Open Compare pricing strategies and Competitor move and response comparison.
+   Use Export decision brief to download the assumptions and results.
+
+OLLAMA-POWERED COMPETITOR RESEARCH
+1. Install and start Ollama. In the models folder, run:
+   ollama pull qwen2.5:3b
+   ollama create startup-analyst -f Modelfile
+2. Enter AI inventory software for independent retailers as the startup idea.
+   Open Customer and competitor evidence and keep the market India-wide.
+3. Under Research competitors and draft a scenario, select Bundled inventory sample. Click Find
+   competitors and draft a stress test. The offline sample has three public
+   product pages. Live web search requires TAVILY_API_KEY or OLLAMA_API_KEY.
+4. Under Simulate a competitor move, click Use Ollama's suggested scenario and
+   run 1,000 simulations. The public sources support the competing offers.
+   The suggested move, start month, duration, and demand loss are assumptions.
+
+LIVE SEARCH CHECK ON A DIFFERENT BUSINESS
+1. Configure TAVILY_API_KEY in the shell that starts the app and keep the
+   local Ollama service running with startup-analyst installed. If you only
+   configure OLLAMA_API_KEY, the app uses Ollama's hosted search.
+2. Enter Appointment booking software for independent salons. Choose Custom
+   startup, enter Independent salon owners as the customer, and keep India-wide.
+3. Select Live web search and click Find competitors and draft a stress test.
+4. Open the citation links and check the exact prices and billing terms. For
+   examples, see https://salonwings.com/pricing and
+   https://invoay.com/salon-billing-software/.
+
+USE A HISTORICAL FORECAST IN THE SIMULATION
+1. Open Train and backtest a demand forecast. For a demo select UK online retail,
+   or upload a date,quantity CSV with at least 84 consecutive calendar days.
+2. Review the 30-day planning estimate and click Apply forecast to simulation.
+3. Confirm the quiet, typical and busy demand fields changed. Run 1,000
+   simulations. The decision brief lists the forecast data source and method.
+
+COMPETITOR RESPONSE DEMO
+1. Open Simulate a competitor move and enable the stress test.
+2. Choose Price cut or discount. Set month 4, a duration of 3 months, and an
+   additional demand loss of 15 percentage points. This is a demo assumption.
+3. Run 1,000 simulations. Under Competitor move and response comparison, compare
+   holding price and spend with a price cut, extra marketing, or improving the offer.
+   Use the cash chart and the profit and survival columns to explain the trade-off.
+
+OPTIONAL LOCAL AI
+Install and open Ollama for Windows (https://ollama.com/download/windows).
+Run ollama pull qwen2.5:0.5b in PowerShell. In Ask the advisor, select
+Ollama, refresh local models, and choose the installed model. The model
+download is separate from the ZIP. Built-in mode is ready for the judge demo.
